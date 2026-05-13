@@ -1,0 +1,154 @@
+.home {
+  display: grid;
+  gap: 1rem;
+}
+
+.home__hero,
+.home__section,
+.home__status {
+  background-color: #ffffff;
+  border: 1px solid #d6dbe3;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.home__eyebrow {
+  margin: 0;
+  color: #1d4ed8;
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.home__hero h1 {
+  margin: 0.6rem 0 0.8rem;
+  line-height: 1.2;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  color: #0f172a;
+  max-width: 20ch;
+}
+
+.home__subtitle {
+  margin: 0;
+  max-width: 60ch;
+  color: #334155;
+  line-height: 1.65;
+}
+
+.home__actions {
+  margin-top: 1.25rem;
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.home__button {
+  text-decoration: none;
+  padding: 0.65rem 1rem;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: 1px solid transparent;
+  transition: background-color 0.2s ease, border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.home__button--primary {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.home__button--primary:hover {
+  background-color: #1d4ed8;
+}
+
+.home__button--secondary {
+  background-color: #eff6ff;
+  color: #1e40af;
+  border-color: #bfdbfe;
+}
+
+.home__button--secondary:hover {
+  background-color: #dbeafe;
+}
+
+.home__section h2,
+.home__status h2 {
+  margin: 0 0 0.8rem;
+  font-size: 1.4rem;
+  color: #0f172a;
+}
+
+.home__section p,
+.home__status p {
+  margin: 0;
+  color: #334155;
+  line-height: 1.65;
+}
+
+.home__section p + p {
+  margin-top: 0.8rem;
+}
+
+.home__steps {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.home__step {
+  border: 1px solid #dce3ef;
+  border-radius: 10px;
+  padding: 1rem;
+  background-color: #f9fbff;
+}
+
+.home__step-number {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 999px;
+  background-color: #dbeafe;
+  color: #1e40af;
+  font-weight: 700;
+}
+
+.home__step h3 {
+  margin: 0.75rem 0 0.5rem;
+  color: #0f172a;
+  font-size: 1.05rem;
+}
+
+.home__step p {
+  margin: 0;
+  color: #334155;
+  line-height: 1.55;
+}
+
+.home__status {
+  border-left: 4px solid #3b82f6;
+}
+
+@media (max-width: 900px) {
+  .home__steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .home__hero,
+  .home__section,
+  .home__status {
+    padding: 1.1rem;
+  }
+
+  .home__button {
+    width: 100%;
+    text-align: center;
+  }
+}
