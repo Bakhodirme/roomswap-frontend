@@ -28,3 +28,28 @@
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 1rem;
 }
+
+.listings__count {
+  margin: 0;
+  color: #475569;
+  font-size: 0.95rem;
+}
+
+.listings__empty {
+  background-color: #ffffff;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+
+.listings__empty h2 {
+  margin: 0 0 0.45rem;
+  color: #0f172a;
+  font-size: 1.1rem;
+}
+
+.listings__empty p {
+  margin: 0;
+  color: #334155;
+  line-height: 1.55;
+}
