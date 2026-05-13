@@ -1,0 +1,137 @@
+.room-details {
+  display: grid;
+  gap: 1rem;
+}
+
+.room-details__header,
+.room-details__card,
+.room-details--not-found {
+  background-color: #ffffff;
+  border: 1px solid #d6dbe3;
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+
+.room-details__location {
+  margin: 0;
+  color: #1d4ed8;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.room-details__header h1,
+.room-details--not-found h1 {
+  margin: 0.45rem 0 0.55rem;
+  color: #0f172a;
+  font-size: clamp(1.65rem, 3.5vw, 2.15rem);
+  line-height: 1.2;
+}
+
+.room-details__subtitle,
+.room-details--not-found p {
+  margin: 0;
+  color: #334155;
+  line-height: 1.6;
+}
+
+.room-details__layout {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 1rem;
+}
+
+.room-details__card h2 {
+  margin: 0 0 0.9rem;
+  color: #0f172a;
+  font-size: 1.2rem;
+}
+
+.room-details__card h3 {
+  margin: 1rem 0 0.5rem;
+  color: #0f172a;
+  font-size: 1rem;
+}
+
+.room-details__list {
+  margin: 0;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.room-details__list div {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 0.6rem 0.7rem;
+}
+
+.room-details__list dt {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.room-details__list dd {
+  margin: 0.25rem 0 0;
+  color: #1e293b;
+  font-size: 0.95rem;
+}
+
+.room-details__description {
+  margin: 0;
+  color: #334155;
+  line-height: 1.65;
+}
+
+.room-details__request-button {
+  margin-top: 1rem;
+  border: 1px solid #bfdbfe;
+  background-color: #eff6ff;
+  color: #1e40af;
+  border-radius: 8px;
+  padding: 0.55rem 0.8rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.room-details__request-button:hover {
+  background-color: #dbeafe;
+}
+
+.room-details__request-message {
+  margin: 0.75rem 0 0;
+  color: #065f46;
+  background-color: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  border-radius: 8px;
+  padding: 0.6rem 0.7rem;
+  line-height: 1.5;
+}
+
+.room-details__back-link {
+  justify-self: start;
+  text-decoration: none;
+  color: #1e40af;
+  font-weight: 600;
+}
+
+.room-details__back-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .room-details__layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .room-details__header,
+  .room-details__card,
+  .room-details--not-found {
+    padding: 1rem;
+  }
+}
