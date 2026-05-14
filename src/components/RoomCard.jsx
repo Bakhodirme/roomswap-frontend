@@ -26,7 +26,7 @@ function RoomCard({ room }) {
         </div>
         <div>
           <dt>Price</dt>
-          <dd>
+          <dd className="room-card__price">
             {room.price} {room.currency}/month
           </dd>
         </div>

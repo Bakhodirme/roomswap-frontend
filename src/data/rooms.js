@@ -42,9 +42,9 @@ const rooms = [
   {
     id: 'lubeck-303',
     title: 'Compact room near university clinic area',
-    city: 'Lubeck',
+    city: 'Lübeck',
     country: 'Germany',
-    university: 'University of Lubeck',
+    university: 'University of Lübeck',
     price: 390,
     currency: 'EUR',
     roomType: 'Private room',
@@ -55,8 +55,8 @@ const rooms = [
     fullDescription:
       'Furnished private room in a student apartment building. Includes basic furniture, high-speed internet, and shared kitchen on the floor.',
     ownerName: 'Marta Neumann',
-    ownerUniversity: 'University of Lubeck',
-    ownerCurrentCity: 'Lubeck',
+    ownerUniversity: 'University of Lübeck',
+    ownerCurrentCity: 'Lübeck',
     ownerDestinationCity: 'Prague',
   },
   {
@@ -117,7 +117,7 @@ const rooms = [
     ownerName: 'Piotr Zielinski',
     ownerUniversity: 'University of Warsaw',
     ownerCurrentCity: 'Warsaw',
-    ownerDestinationCity: 'Lubeck',
+    ownerDestinationCity: 'Lübeck',
   },
 ]
 

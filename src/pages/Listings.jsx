@@ -30,41 +30,43 @@ function Listings() {
 
   return (
     <section className="listings">
-      <header className="listings__header">
-        <h1>Browse Room Listings</h1>
-        <p>
-          Explore current semester swap opportunities posted by exchange
-          students across European university cities.
+      <div className="site-container listings__container">
+        <header className="listings__header">
+          <h1>Browse Room Listings</h1>
+          <p>
+            Explore current semester swap opportunities posted by exchange
+            students across European university cities.
+          </p>
+        </header>
+
+        <FilterBar
+          cityOptions={cityOptions}
+          roomTypeOptions={roomTypeOptions}
+          cityFilter={cityFilter}
+          roomTypeFilter={roomTypeFilter}
+          maxPriceFilter={maxPriceFilter}
+          onCityChange={(event) => setCityFilter(event.target.value)}
+          onRoomTypeChange={(event) => setRoomTypeFilter(event.target.value)}
+          onMaxPriceChange={(event) => setMaxPriceFilter(event.target.value)}
+        />
+
+        <p className="listings__count">
+          Showing {filteredRooms.length} of {rooms.length} rooms
         </p>
-      </header>
 
-      <FilterBar
-        cityOptions={cityOptions}
-        roomTypeOptions={roomTypeOptions}
-        cityFilter={cityFilter}
-        roomTypeFilter={roomTypeFilter}
-        maxPriceFilter={maxPriceFilter}
-        onCityChange={(event) => setCityFilter(event.target.value)}
-        onRoomTypeChange={(event) => setRoomTypeFilter(event.target.value)}
-        onMaxPriceChange={(event) => setMaxPriceFilter(event.target.value)}
-      />
-
-      <p className="listings__count">
-        Showing {filteredRooms.length} of {rooms.length} rooms
-      </p>
-
-      {filteredRooms.length > 0 ? (
-        <div className="listings__grid">
-          {filteredRooms.map((room) => (
-            <RoomCard key={room.id} room={room} />
-          ))}
-        </div>
-      ) : (
-        <section className="listings__empty">
-          <h2>No rooms found</h2>
-          <p>Try changing one or more filters to see more listings.</p>
-        </section>
-      )}
+        {filteredRooms.length > 0 ? (
+          <div className="listings__grid">
+            {filteredRooms.map((room) => (
+              <RoomCard key={room.id} room={room} />
+            ))}
+          </div>
+        ) : (
+          <section className="listings__empty">
+            <h2>No rooms found</h2>
+            <p>Try changing one or more filters to see more listings.</p>
+          </section>
+        )}
+      </div>
     </section>
   )
 }
